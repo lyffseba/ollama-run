@@ -1,0 +1,44 @@
+name: Bug report
+description: Something went wrong when running a file or folder.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Never paste private file contents; a small made-up example is best.
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      description: What you ran, with private text replaced.
+      placeholder: ollama run notes.txt "what is the answer?"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The full output, including any `Error:` line.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `ollama --version`, `rustc --version` if built from source, and your OS.
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: About the file or folder
+      description: Kind and size. A rough description is enough; no private contents.

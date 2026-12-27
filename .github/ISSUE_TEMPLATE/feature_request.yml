@@ -1,0 +1,27 @@
+name: Feature request
+description: A task that is hard or impossible today.
+title: "idea: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Start with the task, not the solution: what are you trying to do with a file or folder?
+  - type: textarea
+    id: task
+    attributes:
+      label: The task
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What happens today
+      description: What you type now, and what the tool does instead.
+    validations:
+      required: true
+  - type: textarea
+    id: ideas
+    attributes:
+      label: Possible approach
+      description: Optional. If it would change flags, output or limits, say so.

@@ -1,0 +1,29 @@
+[package]
+name = "ollama-run"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91"
+description = "ollama, with one addition: `ollama run` accepts a file or a folder"
+license = "MIT"
+authors = ["lyffseba"]
+repository = "https://github.com/lyffseba/ollama-run"
+homepage = "https://github.com/lyffseba/ollama-run#readme"
+readme = "README.md"
+keywords = ["ollama", "llm", "cli", "files", "search"]
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "ollama"
+path = "src/main.rs"
+
+[dependencies]
+base64 = "0.22"
+ctrlc = "3"
+rustyline = { version = "18", default-features = false }
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
