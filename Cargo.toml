@@ -19,7 +19,7 @@ path = "src/main.rs"
 [dependencies]
 base64 = "0.22"
 ctrlc = "3"
-rustyline = { version = "18", default-features = false }
+rustyline = { version = "19", default-features = false }
 serde_json = "1"
 
 [profile.release]
