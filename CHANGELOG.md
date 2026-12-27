@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- [docs/PLATFORM.md](docs/PLATFORM.md): platform direction — model catalog,
+  interchangeable backends (Ollama, llama.cpp, MLX, TypeSafe/Jev), a local
+  broker with GPU leases, typed `decide` capability, and extension modules.
+
 ## [0.1.0] - 2026-12-27
 
 First public release.

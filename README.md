@@ -176,11 +176,19 @@ The docs are organised by what you are trying to do, after
 | Explanation | Why is it built this way? | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
 
 All docs: [docs/README.md](docs/README.md). Changes: [CHANGELOG.md](CHANGELOG.md).
+Platform direction: [docs/PLATFORM.md](docs/PLATFORM.md).
 
 ## Roadmap
 
-Ideas, not promises.
+Ideas, not promises. The bigger picture is in [docs/PLATFORM.md](docs/PLATFORM.md): a
+local model platform with its own catalog, interchangeable runtimes, and typed
+`decide` questions, with this command as its first interpreter.
 
+- An own model catalog and `models` commands across Ollama, Hugging Face GGUF
+  and MLX, with Ollama as one optional backend.
+- A typed `decide` capability served by a local model, or — opt-in — by Jev
+  (TypeSafe's System One API).
+- Extension modules for community apps.
 - Better selection for large repositories: choose a few files first, then read
   within them.
 - Prebuilt binaries for Linux and macOS, so Rust is not needed to install.

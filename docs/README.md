@@ -14,6 +14,10 @@ Project rules live in [CONTRIBUTING.md](../CONTRIBUTING.md), security reporting
 in [SECURITY.md](../SECURITY.md), and the history of releases in
 [CHANGELOG.md](../CHANGELOG.md).
 
+Where the project is going — its model catalog, interchangeable runtimes and
+the local deployment architecture — is in [PLATFORM.md](PLATFORM.md). It is a
+design page, not a description of today's behaviour.
+
 ## Where does a new page go?
 
 - Steps that teach a newcomer: the README quick start, or a new tutorial.
