@@ -4,7 +4,16 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    ignore:
+      # rustyline 19 needs a newer compiler than the pinned 1.94 toolchain.
+      # Remove this when the toolchain is updated.
+      - dependency-name: rustyline
+        versions: [">=19"]
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
       interval: monthly
+    ignore:
+      # The version tag of this action is the Rust release it installs. It is
+      # bumped by hand together with rust-toolchain.toml, never automatically.
+      - dependency-name: dtolnay/rust-toolchain
